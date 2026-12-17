@@ -6,21 +6,23 @@
 
 # HasProxy — Open-Source Proxy & Scraping Toolkit
 
-We build **[HasProxy](https://hasproxy.com)** (Residential Proxies across 195+ countries, never-expiring GB from **$1/GB**, HTTP(S) & SOCKS5, card & crypto checkout) and maintain lightweight MIT-licensed tools for scraping engineers, QA teams, and multi-profile workflows.
+We build **[HasProxy](https://hasproxy.com)** (Residential Proxies across 195+ countries, never-expiring GB from **$1/GB**, verified **SOCKS5 UDP**, US state/city/ASN targeting, no KYC, card & crypto checkout with **+5% crypto bonus**) and maintain lightweight MIT-licensed tools for scraping engineers, QA teams, and antidetect workflows.
 
-### Open-Source Repositories (EN + TR)
+### Open-Source Repositories (EN · RU · TR)
 
 | Repository | Stack | What It Does |
 |---|---|---|
+| **[socks5-udp-checker](https://github.com/voltYazilim/socks5-udp-checker)** | Python (Zero-Dep) | RFC 1928 SOCKS5 TCP + UDP checker — live WebRTC STUN (`:19302`), QUIC (`:443`) & DNS (`:53`) verification |
 | **[proxy-checker-cli](https://github.com/voltYazilim/proxy-checker-cli)** | Python · Node.js | Bulk HTTP(S) & SOCKS5 connectivity, exit IP & latency checker |
+| **[antidetect-proxy-manager](https://github.com/voltYazilim/antidetect-proxy-manager)** | Node.js CLI | Bulk unique-session sticky SOCKS5 generator for Octo Browser, Dolphin{anty}, AdsPower, GoLogin & Multilogin |
+| **[nodriver-stealth-scraper](https://github.com/voltYazilim/nodriver-stealth-scraper)** | Python · nodriver | Geo-aligned stealth browser scraper with IP whitelist & WebRTC leak protection |
 | **[playwright-residential-proxy-starter](https://github.com/voltYazilim/playwright-residential-proxy-starter)** | Playwright · Scrapy | Rotating & sticky residential templates + 60–80% bandwidth blocker |
-| **[antidetect-proxy-manager](https://github.com/voltYazilim/antidetect-proxy-manager)** | Node.js CLI | Bulk unique-session sticky SOCKS5 generator for AdsPower, Dolphin Anty, GoLogin & Multilogin |
-| **[nodriver-stealth-scraper](https://github.com/voltYazilim/nodriver-stealth-scraper)** | Python · nodriver | Geo-aligned stealth browser scraper with WebRTC leak protection |
 | **[serp-geo-rank-tracker](https://github.com/voltYazilim/serp-geo-rank-tracker)** | Python | Country & city-targeted SERP and localized price verifier |
 | **[awesome-web-scraping-and-proxies](https://github.com/voltYazilim/awesome-web-scraping-and-proxies)** | Curated List | Open-source web scraping libraries, stealth browsers, and proxy diagnostic tools |
 
-### Free Online Diagnostic Tools (No Sign-Up)
+### Guides & Free Online Diagnostic Tools (No Sign-Up)
 
+- [Protocols & SOCKS5 UDP Matrix](https://hasproxy.com/en/protocols) · [Octo Browser Guide](https://hasproxy.com/en/integrations/octo-browser) · [Nodriver Guide](https://hasproxy.com/en/integrations/nodriver)
 - [Bulk Proxy Checker](https://hasproxy.com/en/tools/proxy-checker) · [Proxy Speed Test](https://hasproxy.com/en/tools/proxy-speed-test) · [IP Rotation Test](https://hasproxy.com/en/tools/rotation-test) · [HTTP Header Leak Checker](https://hasproxy.com/en/tools/header-checker) · [IP & ASN Lookup](https://hasproxy.com/en/tools/ip-lookup)
 
 ### Links
