@@ -12,6 +12,10 @@ We build **[HasProxy](https://hasproxy.com)** (Residential Proxies across 195+ c
 
 | Repository | Stack | What It Does |
 |---|---|---|
+| **[globe-ip-changer-extension](https://github.com/voltYazilim/globe-ip-changer-extension)** | Chrome · Firefox MV3 | One-click 3D Earth globe residential IP changer with 200+ countries, sticky timer, port rotation & WebRTC guard |
+| **[hasproxy-browser-extension](https://github.com/voltYazilim/hasproxy-browser-extension)** | Chrome · Firefox MV3 | Multi-profile HTTP(S)/SOCKS5 proxy switcher & WebRTC guard ([Firefox AMO](https://addons.mozilla.org/en-US/firefox/addon/hasproxy-switcher-webrtc-guard/)) |
+| **[hasproxy-mcp](https://github.com/voltYazilim/hasproxy-mcp)** | Node.js · MCP (`npx`) | Zero-dependency stdio MCP server for Claude & Cursor — [Official Verified on Glama.ai](https://glama.ai/mcp/servers/voltYazilim/hasproxy-mcp) |
+| **[proxy-string-kit](https://github.com/voltYazilim/proxy-string-kit)** / **[js](https://github.com/voltYazilim/proxy-string-kit-js)** | PyPI · npm | Zero-dep proxy string parser, normalizer, geo/sticky builder & Chromium MV3 auth helper |
 | **[socks5-udp-checker](https://github.com/voltYazilim/socks5-udp-checker)** | Python (Zero-Dep) | RFC 1928 SOCKS5 TCP + UDP checker — live WebRTC STUN (`:19302`), QUIC (`:443`) & DNS (`:53`) verification |
 | **[proxy-checker-cli](https://github.com/voltYazilim/proxy-checker-cli)** | Python · Node.js | Bulk HTTP(S) & SOCKS5 connectivity, exit IP & latency checker |
 | **[antidetect-proxy-manager](https://github.com/voltYazilim/antidetect-proxy-manager)** | Node.js CLI | Bulk unique-session sticky SOCKS5 generator for Octo Browser, Dolphin{anty}, AdsPower, GoLogin & Multilogin |
