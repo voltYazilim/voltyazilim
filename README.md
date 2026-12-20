@@ -36,3 +36,8 @@ We build **[HasProxy](https://hasproxy.com)** (Residential Proxies across 195+ c
 - Trustpilot: https://www.trustpilot.com/review/hasproxy.com
 - Dev.to: https://dev.to/hasproxy · Hashnode: https://hasproxy.hashnode.dev · Medium: https://medium.com/@hasproxy
 - Telegram: [@hasproxy](https://t.me/hasproxy) · Email: `info@hasproxy.com`
+
+---
+
+### Open-Source Docs & Tools Portal
+Browse all CLI references, SDK install commands, and regional proxy benchmarks at **[voltyazilim.github.io](https://voltyazilim.github.io/)**.
